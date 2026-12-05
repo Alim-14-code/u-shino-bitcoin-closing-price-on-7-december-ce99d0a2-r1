@@ -1,0 +1,1 @@
+Build R1 for make.fun competition u-shino-bitcoin-closing-price-on-7-december-ce99d0a2: one exact Bitcoin closing price call for 7 December 2026 plus one sentence of concrete reasoning, written to /output/entry.txt.
